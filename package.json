@@ -1,0 +1,10 @@
+{
+  "name": "kstl-website",
+  "version": "3.0.0",
+  "description": "Website Laboratorium Konversi dan Sistem Tenaga Listrik (KSTL), Fakultas Teknik, Universitas Jember — satu index.html + Google Apps Script",
+  "private": true,
+  "scripts": {
+    "dev": "node tools/mock-api.js",
+    "test": "node --test tests/"
+  }
+}
